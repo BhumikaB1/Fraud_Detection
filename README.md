@@ -126,19 +126,19 @@ Random Forest
 Significantly better balance
 Higher precision and F1-score
 More practical for real-world deployment
+
 🚀 How to Run the Project
 Step 1 — Install Dependencies
 pip install pandas numpy matplotlib seaborn scikit-learn
 Step 2 — Download Dataset
-
 Download:
-creditcard.csv
-
+creditcard.csv from kaggle
 Place it in the same folder as:
 
 fraud_detection.py
 Step 3 — Run the Program
 python fraud_detection.py
+
 📁 Project Structure
 Fraud-Detection-Project/
 │
@@ -146,6 +146,7 @@ Fraud-Detection-Project/
 ├── fraud_detection.py
 ├── screenshots/
 └── README.md
+
 🧪 Sample Output
 Logistic Regression
 Accuracy ≈ 97%
@@ -154,17 +155,20 @@ Random Forest
 Accuracy ≈ 99.9%
 Precision ≈ 93%
 F1 Score ≈ 87%
+
 ⚠️ Challenges Faced
 Severe class imbalance
 High false positive rates
 Large dataset processing
 Logistic Regression convergence warnings
+
 💡 Future Improvements
 Real-time fraud monitoring
 Deep Learning models
 XGBoost implementation
 Stream processing for live banking systems
 Web dashboard for fraud analytics
+
 🏁 Conclusion
 
 This project demonstrates how machine learning and data mining techniques can be applied to real-world financial security problems.
