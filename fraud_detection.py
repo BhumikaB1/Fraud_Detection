@@ -1,6 +1,4 @@
 # Financial Fraud Detection Project
-# PRN: 20240802641, 20240802614
-
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
